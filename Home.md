@@ -4,6 +4,9 @@
 ___
 - ### [v0.2.0]
   - #### **Stable Release**
+  - **[v0.1.3]**
+    - Fixed prototype spawning
+
   - **[v0.1.2]**
     - Modified recovery creeps to be able to pick up dropped resources as well as mine them
     - Added builder role
