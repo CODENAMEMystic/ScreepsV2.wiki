@@ -4,6 +4,8 @@
 ___
 - ### [v0.2.0]
   - #### **Stable Release**
+    - Added repairer role
+
   - **[v0.1.3]**
     - Fixed prototype spawning
 
